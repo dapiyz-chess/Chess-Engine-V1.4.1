@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8" /><title>Chess Analysis Arrow</title><link rel="stylesheet" href="popup.css" /></head>
+<body>
+  <h1>♞ Chess Analysis Arrow</h1>
+  <p class="hint">Aktif di chess.com (analisis, review, dan game).</p>
+  <button id="show" type="button">Tampilkan widget</button>
+  <label>Engine <select id="engine"></select></label>
+  <label>Depth <select id="depth"></select></label>
+  <label>Multi-PV <select id="multipv"></select></label>
+  <label>Warna panah <input id="arrowColor" type="color" /></label>
+  <label>Ketebalan panah <input id="arrowThickness" type="range" /></label>
+  <label>Warna panah RGB <input id="arrowRgb" type="checkbox" /></label>
+  <label>Outline panah <input id="arrowOutline" type="checkbox" /></label>
+  <label>Warna outline <input id="arrowOutlineColor" type="color" /></label>
+  <label>Panah untuk giliran
+    <select id="arrowTurn"><option value="auto">Otomatis (game: giliran saya)</option><option value="mine">Giliran saya saja</option><option value="both">Kedua pihak</option></select>
+  </label>
+  <label>Tampilkan panah <input id="arrowVisible" type="checkbox" /></label>
+  <label>Tampilkan evaluasi <input id="showEvaluation" type="checkbox" /></label>
+  <label>Analisis otomatis <input id="autoAnalysis" type="checkbox" /></label>
+  <label>Privacy Blur <input id="privacyBlur" type="checkbox" /></label>
+  <label>Giliran
+    <select id="turnOverride"><option value="auto">Otomatis</option><option value="w">Putih jalan</option><option value="b">Hitam jalan</option></select>
+  </label>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+body{width:300px;margin:0;padding:14px;background:#16181d;color:#e6e8ec;font:13px system-ui,sans-serif}
+h1{font-size:15px;margin:0 0 4px}.hint{color:#9aa3b2;font-size:12px;margin:0 0 10px}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0;color:#9aa3b2}
+select{background:#1e2127;color:#e6e8ec;border:1px solid #2f343d;border-radius:8px;padding:4px 6px;max-width:170px}
+input[type=color]{width:38px;height:26px;padding:0;border:1px solid #2f343d;border-radius:6px;background:#1e2127;cursor:pointer}
+input[type=range]{width:130px;accent-color:#3fb950}input[type=checkbox]{accent-color:#3fb950}
+button{width:100%;padding:8px;border-radius:9px;border:1px solid #2a8a42;background:#1f6f33;color:#fff;font-weight:600;cursor:pointer}
+button:hover{background:#26823d}

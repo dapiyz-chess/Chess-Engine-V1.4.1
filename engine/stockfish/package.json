@@ -1,0 +1,5 @@
+{
+  "type": "commonjs",
+  "private": true,
+  "description": "Build Stockfish adalah skrip klasik/CommonJS; package.json ini mencegah \"type\": \"module\" di root memperlakukannya sebagai ESM."
+}
